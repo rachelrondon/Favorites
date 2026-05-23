@@ -1,5 +1,13 @@
+:root {
+  --color-shadow-grey: #1f232a;
+}
+
 .App {
   text-align: center;
+  display: flex;
+  justify-content: center;
+  background-color: var(--color-shadow-grey);
+  height: 100vh;
 }
 
 .App-logo {

@@ -1,0 +1,24 @@
+:root {
+  --color-bright-snow: #fafbf9;
+  --color-shadow-grey: #1f232a;
+  --color-blue-slate: #4e596f;
+}
+
+.card {
+  background-color: var(--color-shadow-grey);
+  border: 0.0125rem solid var(--color-bright-snow);
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+  display: flex;
+  height: 10rem;
+  justify-content: flex-end;
+  margin: 3rem;
+  width: 10rem;
+}
+
+.icon {
+  color: var(--color-bright-snow);
+  height: 1.75rem;
+  margin: 1rem;
+  width: 1.75rem;
+}
